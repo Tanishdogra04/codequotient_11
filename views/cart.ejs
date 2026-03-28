@@ -1,0 +1,38 @@
+<h2 style="text-align:center;">🛒 My Cart</h2>
+
+<div style="text-align:center;">
+  <a href="/">⬅ Back to Products</a>
+</div>
+
+<hr>
+
+<div style="display:flex; flex-wrap:wrap; justify-content:center;">
+
+<% cart.forEach(p => { %>
+  <div style="border:1px solid #ccc; padding:15px; margin:10px; width:220px; text-align:center; border-radius:10px;">
+
+    <!-- IMAGE -->
+    <img src="<%= p.image %>" width="150" style="border-radius:10px;">
+
+    <!-- NAME -->
+    <h3><%= p.name %></h3>
+
+    <!-- PRICE -->
+    <p>₹<%= p.price %></p>
+
+    <!-- QUANTITY CONTROLS -->
+    <div>
+      <a href="/dec/<%= p.id %>">➖</a>
+      <span style="margin: 0 10px;"><%= p.qty %></span>
+      <a href="/inc/<%= p.id %>">➕</a>
+    </div>
+
+    <!-- DELETE -->
+    <div style="margin-top:10px;">
+      <a href="/delete/<%= p.id %>" style="color:red;">Delete</a>
+    </div>
+
+  </div>
+<% }) %>
+
+</div>

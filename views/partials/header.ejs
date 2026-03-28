@@ -1,0 +1,13 @@
+<nav>
+  <a href="/">Home</a>
+
+  <div>
+    <% if (user) { %>
+    <span>Welcome <%= user.email %></span>
+      <a href="/logout">Logout</a>
+    <% } else { %>
+      <a href="/login">Login</a>
+      <a href="/register">Register</a>
+    <% } %>
+  </div>
+</nav>

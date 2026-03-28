@@ -1,7 +1,41 @@
 {
-  "users": [
-    { "username": "admin", "password": "123", "role": "admin" },
-    { "username": "user", "password": "123", "role": "user" }
-  ],
-  "products": []
+  "users": [],
+  "products": [
+    {
+      "id": 1,
+      "name": "Hoodie",
+      "image": "https://images.unsplash.com/photo-1523381210434-271e8be1f52b",
+      "description": "Comfortable hoodie"
+    },
+    {
+      "id": 2,
+      "name": "Jeans",
+      "image": "https://images.unsplash.com/photo-1541099649105-f69ad21f3246",
+      "description": "Stylish jeans"
+    },
+    {
+      "id": 3,
+      "name": "Shoes",
+      "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff",
+      "description": "Running shoes"
+    },
+    {
+      "id": 4,
+      "name": "Watch",
+      "image": "https://images.unsplash.com/photo-1519741497674-611481863552",
+      "description": "Smart watch"
+    },
+    {
+      "id": 5,
+      "name": "Bag",
+      "image": "https://images.unsplash.com/photo-1584917865442-de89df76afd3",
+      "description": "Travel bag"
+    },
+    {
+      "id": 6,
+      "name": "T-shirt",
+      "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab",
+      "description": "Casual t-shirt"
+    }
+  ]
 }

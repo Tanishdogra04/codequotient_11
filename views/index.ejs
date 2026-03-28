@@ -1,11 +1,29 @@
-<h2>Products</h2>
+<%- include('partials/header') %>
 
-<a href="/admin">Admin Panel</a>
+<h2 style="text-align:center;">🛍 Products</h2>
 
-<% products.forEach(p => { %>
-  <div>
-    <img src="/uploads/<%= p.image %>" width="100">
-    <h3><%= p.name %></h3>
-    <p><%= p.desc %></p>
+<div class="container">
+  <% products.forEach(p => { %>
+    <div class="card">
+      <img src="<%= p.image %>">
+      <h3><%= p.name %></h3>
+      <button onclick="viewDetails(<%= p.id %>)">View Details</button>
+    </div>
+  <% }) %>
+</div>
+
+<div style="text-align:center;">
+  <button class="load-btn" onclick="loadMore()">Load More</button>
+</div>
+
+<!-- MODAL -->
+<div id="modal" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal()">❌</span>
+    <h3 id="title"></h3>
+    <p id="desc"></p>
   </div>
-<% }) %>
+</div>
+
+<link rel="stylesheet" href="/style.css">
+<script src="/script.js"></script>
