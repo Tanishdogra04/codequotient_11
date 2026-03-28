@@ -1,0 +1,29 @@
+<h1>Welcome Admin</h1>
+
+<form action="/add-product" method="POST" enctype="multipart/form-data">
+  <input name="name" placeholder="Product Name" required>
+  <input name="desc" placeholder="Description" required>
+  <input name="price" placeholder="Price" required>
+  <input name="qty" placeholder="Quantity" required>
+  <input type="file" name="image" required>
+  <button>Add Product</button>
+</form>
+
+<hr>
+
+<% products.forEach(p => { %>
+  <div>
+    <img src="/uploads/<%= p.image %>" width="100">
+    <p><%= p.name %></p>
+
+    <form action="/update/<%= p.id %>" method="POST">
+      <input name="name" value="<%= p.name %>">
+      <input name="desc" value="<%= p.desc %>">
+      <input name="price" value="<%= p.price %>">
+      <input name="qty" value="<%= p.qty %>">
+      <button>Update</button>
+    </form>
+
+    <a href="/delete/<%= p.id %>">Delete</a>
+  </div>
+<% }) %>
